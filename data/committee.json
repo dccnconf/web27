@@ -1,0 +1,57 @@
+[{
+  "name": "Vladimir M. Vishnevsky",
+  "slug": "vishn",
+  "chair": true,
+  "affiliations": [{"slug":  "ipu"}, {"slug":  "ieee"}],
+  "avatar": "/images/avatars/vishnevsky.jpg",
+  "order": 1
+}, {
+  "name": "Konstantin E. Samouylov",
+  "slug": "sam",
+  "chair": true,
+  "affiliations": [{"slug":  "rudn"}],
+  "avatar": "/images/avatars/samouylov.jpg",
+  "order": 2
+}, {
+  "name": "Nika Ivanova",
+  "slug": "nika",
+  "affiliations": [{"slug":  "ipu"}],
+  "avatar": "/images/avatars/ivanova_nika.png",
+  "order": 3
+}, {
+  "name": "Dmitry Kozyrev",
+  "slug": "dmitry",
+  "affiliations": [{"slug": "rudn"}],
+  "avatar": "/images/avatars/kozyrev.jpeg",
+  "order": 4
+}, {
+  "name": "Olga Semenova",
+  "slug": "olga",
+  "affiliations": [{"slug":  "ipu"}],
+  "avatar": "/images/avatars/semenova_olga.jpg",
+  "order": 5
+}, {
+  "name": "Irina Kochetkova",
+  "slug": "gudkova",
+  "affiliations": [{"slug":  "rudn"}],
+  "avatar": "/images/avatars/gudkova.jpeg",
+  "order": 6
+}, {
+  "name": "Yana Aleksandrova",
+  "slug": "yana",
+  "affiliations": [{"slug":  "ipu"}],
+  "avatar": "/images/avatars/yana_aleksandrova.png",
+  "order": 7
+},  {
+  "name": "Svetlana Moiseeva",
+  "slug": "moiseeva",
+  "affiliations": [{"slug":  "tsu"}],
+  "avatar": "/images/avatars/moiseeva.png",
+  "order": 8
+}, {
+  "name": "Tatiana Atanasova",
+  "slug": "atanasova",
+  "affiliations": [{"slug":  "iict"}],
+  "avatar": "/images/avatars/atanasova.jpg",
+  "order": 9
+}]
